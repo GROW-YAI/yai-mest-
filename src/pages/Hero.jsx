@@ -19,7 +19,7 @@ const Hero = () => {
   const deletingSpeed = 100;
   const pauseDuration = 2000;
 
-  const backgroundImages = [bgImage1, bgImage2, bgImage3, bgImage4, bgImage5];
+  const backgroundImages = [/* bgImage1, bgImage2,  */bgImage3/* , bgImage4, bgImage5 */];
 
   // Typewriter Effect
   useEffect(() => {

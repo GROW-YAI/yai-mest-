@@ -137,7 +137,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="mt-12 pt-8 border-t border-blue-800" data-aos="fade-up" role="region" aria-label="Social media links">
+              {/* <div className="mt-12 pt-8 border-t border-blue-800" data-aos="fade-up" role="region" aria-label="Social media links">
                 <h3 className="font-semibold mb-6" role="heading" aria-level="3">Connect With Us</h3>
                 <div className="flex flex-wrap gap-4 " role="list">
                   {socialLinks.map((social, index) => (
@@ -158,7 +158,7 @@ const Contact = () => {
                     </a>
                   ))}
                 </div>
-              </div>
+              </div> */}
             </div>
 
             {/* Contact Form */}

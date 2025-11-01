@@ -119,7 +119,7 @@ const AboutInnovator = () => {
               </div>
 
               {/* Enhanced Social Links */}
-              <div 
+              {/* <div 
                 className=" justify-center space-x-3 pt-8 flex-col border-t border-gray-200"
                 data-aos="fade-up"
                 data-aos-delay="200"
@@ -139,7 +139,7 @@ const AboutInnovator = () => {
                     </a>
                   ))}
                 </div> 
-              </div>
+              </div> */}
               
             </div>
           </div>
